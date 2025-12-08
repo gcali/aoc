@@ -61,14 +61,6 @@ export const laboratories = entryForFile(
             }
         }
         await resultOutputCallback(splits);
-        // const ns = new Parser(lines)
-        //     .asNumbers()
-        //     .run();
-        // let result: any = 0
-        // for (let i = 0; i < ns.length; i++) { 
-        //     const x = ns[i];
-        // }
-        // await resultOutputCallback(result);
     },
     //00:20:13
     async ({ lines, outputCallback, resultOutputCallback }) => {

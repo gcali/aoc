@@ -6,6 +6,7 @@ import { printingDepartment } from "./printing-department";
 import { cafeteria } from "./cafeteria";
 import { trashCompactor } from "./trash-compactor";
 import { laboratories } from "./laboratories";
+import { playground } from "./playground";
 
 export const entries: Entry[] = [
     secretEntrance,
@@ -15,4 +16,5 @@ export const entries: Entry[] = [
     cafeteria,
     trashCompactor,
     laboratories,
+    playground,
 ];

@@ -489,8 +489,13 @@ export const serialization = {
 };
 
 export const euclidean3dDistance = (a: Coordinate3d, b: Coordinate3d): number => {
-    return Math.sqrt((b.x - a.x) ** 2 + (b.y - a.y) ** 2 + (b.z - a.z) ** 2);
+    return Math.sqrt(squaredEuclidean3dDistance(a, b));
 };
+
+export const squaredEuclidean3dDistance = (a: Coordinate3d, b: Coordinate3d): number => {
+    return (b.x - a.x) ** 2 + (b.y - a.y) ** 2 + (b.z - a.z) ** 2;
+};
+
 
 export const multiplyCoordinate = (a: Coordinate, b: Coordinate): Coordinate => {
     return {
