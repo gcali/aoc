@@ -5,6 +5,7 @@ import { lobby } from "./lobby";
 import { printingDepartment } from "./printing-department";
 import { cafeteria } from "./cafeteria";
 import { trashCompactor } from "./trash-compactor";
+import { laboratories } from "./laboratories";
 
 export const entries: Entry[] = [
     secretEntrance,
@@ -13,4 +14,5 @@ export const entries: Entry[] = [
     printingDepartment,
     cafeteria,
     trashCompactor,
+    laboratories,
 ];
