@@ -1,6 +1,6 @@
 export const baseState = {
     dates: {
-        year: 2024
+        year: 2025
     }
 };
 
