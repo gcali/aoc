@@ -165,7 +165,11 @@ reader(async (lines) => {
         }
         resultCalls++;
         if (typeof line === "string" || typeof line === "number" || typeof line === "bigint") {
-            clipboard.writeSync(line.toString());
+            try {
+                clipboard.writeSync(line.toString());
+            } catch {
+                // no clipboard available, e.g. over ssh
+            }
             console.log(line);
         } else {
             console.log(JSON.stringify(line));
