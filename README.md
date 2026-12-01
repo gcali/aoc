@@ -8,3 +8,8 @@ The website is deployed [here](https://gcali.github.io/aoc2018); to host it loca
 npm install
 npm run serve
 ```
+## Docker image
+
+Pushes to `master` build `ghcr.io/gcali/aoc` (tags `latest` and `sha-<commit>`): nginx on port 8080
+serving the site under `/aoc/`, with `/` redirecting there. It runs with a read-only root filesystem
+if `/tmp` is a tmpfs.
