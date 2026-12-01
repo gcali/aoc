@@ -71,6 +71,7 @@ export const entryList: { [key: string]: EntryRoute[] } = {
     2023: enrichList(entries2023),
     2024: enrichList(entries2024),
     2025: enrichList(entries2025),
+    2026: enrichList([]),
 };
 
 
