@@ -1,5 +1,5 @@
 import { entryForFile } from "../../entry";
-const {primalityTest} = require("primality-test");
+import { primalityTest } from "primality-test";
 
 const isProbablyPrime = async (e: number, rounds?: number): Promise<boolean> => {
     const res = rounds !== undefined ? (await primalityTest(e, {numRounds: rounds})) : await primalityTest(e);

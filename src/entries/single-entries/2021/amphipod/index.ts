@@ -1,4 +1,4 @@
-import BinaryHeap from "priorityqueue/lib/cjs";
+import BinaryHeap from "priorityqueue";
 import { Coordinate, manhattanDistance, serialization } from "../../../../support/geometry";
 import { entryForFile } from "../../../entry";
 import { buildVisualizer } from "./visualizer";
@@ -245,7 +245,7 @@ export const amphipod = entryForFile(
         supportsQuickRunning: true,
         embeddedData: true,
         suggestedDelay: 300,
-        exampleInput: require("./example").exampleInput
+        exampleInput
     }
 );
 

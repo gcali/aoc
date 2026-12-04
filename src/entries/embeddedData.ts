@@ -11,6 +11,8 @@ const parse = (data: string): string[] => {
 export const disabledYear: string | undefined = "2025";
 
 
+const dataFiles = import.meta.glob<string>("../../data/*/*.txt", { query: "?raw", import: "default" });
+
 export const embeddedLines = Object.keys(entryList).flatMap((year) => entryList[year].map((entry) => {
     return {
         year,
@@ -22,10 +24,7 @@ export const embeddedLines = Object.keys(entryList).flatMap((year) => entryList[
     acc[metadata.key] = async () => {
         console.log("Loading " + metadata.key);
         const key = metadata.embeddedData === true ? metadata.key : metadata.embeddedData!;
-        const data = (await import(
-            /* webpackChunkName: "[request]" */
-            `../../data/${next.year}/${key}.txt`
-        )).default as string;
+        const data = await dataFiles[`../../data/${next.year}/${key}.txt`]();
         return parse(data);
     };
     return acc;

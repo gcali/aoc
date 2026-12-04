@@ -70,7 +70,7 @@ class RealVisualizer implements ITransparentOrigamiVisualizer {
 
         blob.name = "test";
 
-        const {createWorker} = require("tesseract.js");
+        const { createWorker } = await import("tesseract.js");
 
         const worker = createWorker();
 
@@ -79,7 +79,7 @@ class RealVisualizer implements ITransparentOrigamiVisualizer {
         await worker.initialize("eng");
         const {data: { text } } = await worker.recognize(blob, {
             tessedit_char_blacklist: "."
-        });
+        } as Parameters<typeof worker.recognize>[1]);
 
         return [...(text as string)].filter((e) => e !== ".").join("");
     }

@@ -3,15 +3,23 @@
     "target": "esnext",
     "module": "esnext",
     "strict": true,
+    "skipLibCheck": true,
     "jsx": "preserve",
     "importHelpers": true,
-    "moduleResolution": "node",
+    "moduleResolution": "bundler",
     "experimentalDecorators": true,
+    "useDefineForClassFields": false,
     "esModuleInterop": true,
     "allowSyntheticDefaultImports": true,
     "sourceMap": true,
+    "noEmit": true,
+    "paths": {
+      "@/*": ["./src/*"],
+      "priorityqueue": ["./node_modules/priorityqueue/lib/index.d.ts"],
+      "priorityqueue/*": ["./node_modules/priorityqueue/lib/*.d.ts"]
+    },
     "types": [
-      "webpack-env",
+      "vite/client",
       "node"
     ],
     "lib": [
@@ -21,12 +29,13 @@
       "scripthost"
     ]
   },
+  "vueCompilerOptions": {
+    "target": 2.7,
+    "plugins": ["@vue/language-plugin-pug"]
+  },
   "include": [
     "src/**/*.ts",
-    "src/**/*.tsx",
-    "src/**/*.vue",
-    "tests/**/*.ts",
-    "tests/**/*.tsx",
+    "src/**/*.vue"
   ],
   "exclude": [
     "node_modules",

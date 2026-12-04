@@ -1,7 +1,6 @@
 import { entryForFile } from "../../entry";
 import { Queue } from "../../../support/data-structure";
-import { PriorityQueue } from "priorityqueue/lib/cjs/PriorityQueue";
-import { PairingHeap } from "priorityqueue/lib/cjs";
+import PairingHeap from "priorityqueue/PairingHeap";
 
 interface State {
     hitPoints: number;

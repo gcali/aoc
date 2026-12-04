@@ -1,5 +1,4 @@
-import { BinaryHeap } from "priorityqueue/lib/cjs/BinaryHeap";
-import { PriorityQueue } from "priorityqueue/lib/cjs/PriorityQueue";
+import BinaryHeap from "priorityqueue/BinaryHeap";
 import { Queue } from "../../../support/data-structure";
 import { CCoordinate, Coordinate, directionList, directions, getSurrounding, manhattanDistance } from "../../../support/geometry";
 import { hexManhattanDistance } from "../../../support/hex-geometry";

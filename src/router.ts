@@ -62,6 +62,6 @@ flat.flatMap((k) => k).forEach((k) => {
 
 export default new Router({
   mode: "hash",
-  base: process.env.BASE_URL,
+  base: import.meta.env.BASE_URL,
   routes
 });

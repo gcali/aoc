@@ -1,4 +1,3 @@
-import { PriorityQueue } from "priorityqueue/lib/cjs/PriorityQueue";
 import { DefaultDict, Queue } from "./data-structure";
 
 type GraphEdge<T> = {

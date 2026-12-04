@@ -1,10 +1,10 @@
-FROM node:18 AS build
+FROM node:24 AS build
 WORKDIR /app
 
 COPY package.json package-lock.json .npmrc ./
 RUN npm ci
 
-COPY babel.config.js postcss.config.js tsconfig.json tslint.json vue.config.js .browserslistrc ./
+COPY index.html vite.config.ts tsconfig.json postcss.config.js .browserslistrc ./
 COPY public ./public
 COPY data ./data
 COPY src ./src

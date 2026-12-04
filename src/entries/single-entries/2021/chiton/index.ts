@@ -1,4 +1,4 @@
-import { BinaryHeap } from "priorityqueue/lib/cjs/BinaryHeap";
+import BinaryHeap from "priorityqueue/BinaryHeap";
 import { Coordinate, getSurrounding, isInBounds, scalarCoordinates } from "../../../../support/geometry";
 import { FixedSizeMatrix } from "../../../../support/matrix";
 import { defaultSerializers } from "../../../../support/serialization";

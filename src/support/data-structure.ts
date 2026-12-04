@@ -2,8 +2,8 @@ import { Dictionary } from "linq-typescript";
 import { coordinateToKey } from "../entries/single-entries/2019/oxygen-system";
 import { serialization } from "./geometry";
 import { ISerializer } from "./serialization";
-import BinaryHeap from "priorityqueue/lib/cjs";
-import { PriorityQueue } from "priorityqueue/lib/cjs/PriorityQueue";
+import BinaryHeap from "priorityqueue";
+import type { PriorityQueueInstance as PriorityQueue } from "priorityqueue";
 
 interface QueueNode<T> { element: T; next?: QueueNode<T>; }
 

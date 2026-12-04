@@ -1,4 +1,4 @@
-import { PairingHeap } from "priorityqueue/lib/cjs";
+import PairingHeap from "priorityqueue/PairingHeap";
 import { buildGroupsFromSeparator } from "../../../../support/sequences";
 import { entryForFile } from "../../../entry";
 import { buildVisualizer } from "./visualizer";
