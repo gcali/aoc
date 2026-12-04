@@ -1,4 +1,3 @@
-import fetch from "node-fetch";
 import fs from "fs";
 import { parse } from "node-html-parser";
 import { getLastYear } from "./support/entry-list-helper";
