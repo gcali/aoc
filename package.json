@@ -57,7 +57,7 @@
     "@vue/language-plugin-pug": "^2.2.12",
     "autoprefixer": "^10.7.1",
     "chai": "^6.3.0",
-    "mocha": "^11.8.0",
+    "mocha": "^12.0.3",
     "pug": "^3.0.4",
     "push-dir": "^0.4.1",
     "sass": "^1.108.2",
